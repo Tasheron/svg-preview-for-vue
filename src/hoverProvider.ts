@@ -33,7 +33,8 @@ export class SvgHoverProvider implements vscode.HoverProvider {
       enabledCommands: ['svgPreview.copySvg', 'svgPreview.openPreview']
     };
     markdown.supportHtml = true;
-    markdown.appendMarkdown(`![SVG preview](${image.toString()})\n\n`);
+    // Preserve the data URI delimiters (+xml;base64,) in the Markdown image URL.
+    markdown.appendMarkdown(`![SVG preview](${image.toString(true)})\n\n`);
     markdown.appendMarkdown(`**${formatDimensions(preview)}**\n\n`);
     if (preview.dimensions.viewBox) {
       markdown.appendMarkdown(`viewBox: \`${preview.dimensions.viewBox}\`\n\n`);

@@ -50,6 +50,7 @@ In VS Code or Cursor, you can also use Extensions -> Install from VSIX.
   "svgPreview.previewSize": 56,
   "svgPreview.background": "transparent",
   "svgPreview.showBorder": true,
+  "svgPreview.showCodeLens": true,
   "svgPreview.autoRefresh": true,
   "svgPreview.maxPreviewWidth": 180,
   "svgPreview.viewBoxBorderColor": "#4da3ff",
@@ -60,6 +61,8 @@ In VS Code or Cursor, you can also use Extensions -> Install from VSIX.
 ```
 
 `svgPreview.background` supports `transparent`, `white`, and `dark`.
+
+Set `svgPreview.showCodeLens` to `false` to hide the three actions above each SVG. Gutter thumbnails, hover previews, and CodeLens from other extensions remain available.
 
 ## Notes On Vue Syntax
 

@@ -102,7 +102,7 @@ export class SvgCodeLensProvider implements vscode.CodeLensProvider {
   constructor(private readonly cache: SvgPreviewCache) {}
 
   provideCodeLenses(document: vscode.TextDocument): vscode.CodeLens[] {
-    if (!isSupportedDocument(document)) {
+    if (!isSupportedDocument(document) || !getConfig().showCodeLens) {
       return [];
     }
 

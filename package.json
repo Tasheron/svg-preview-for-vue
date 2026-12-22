@@ -96,6 +96,11 @@
           "default": true,
           "description": "Show a subtle border around inline previews."
         },
+        "svgPreview.showCodeLens": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show the Open SVG Preview, Copy SVG, and Export PNG actions above inline SVGs."
+        },
         "svgPreview.autoRefresh": {
           "type": "boolean",
           "default": true,

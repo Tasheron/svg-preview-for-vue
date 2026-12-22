@@ -6,6 +6,7 @@ export interface SvgPreviewConfig {
   previewSize: number;
   background: PreviewBackground;
   showBorder: boolean;
+  showCodeLens: boolean;
   autoRefresh: boolean;
   maxPreviewWidth: number;
   viewBoxBorderColor: string;

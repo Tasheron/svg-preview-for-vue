@@ -26,6 +26,11 @@ export function activate(context: vscode.ExtensionContext): void {
     inlinePreview,
     explorerProvider,
     vscode.languages.registerCodeLensProvider(selectors, codeLensProvider),
+    vscode.workspace.onDidChangeConfiguration((event) => {
+      if (event.affectsConfiguration('svgPreview.showCodeLens')) {
+        codeLensProvider.refresh();
+      }
+    }),
     vscode.languages.registerHoverProvider(selectors, hoverProvider),
     vscode.window.registerTreeDataProvider('svgPreviewExplorer', explorerProvider)
   );

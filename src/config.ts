@@ -11,6 +11,7 @@ export function getConfig(): SvgPreviewConfig {
     previewSize: clamp(config.get<number>('previewSize', 56), 24, 512),
     background: backgrounds.has(background as PreviewBackground) ? (background as PreviewBackground) : 'transparent',
     showBorder: config.get<boolean>('showBorder', true),
+    showCodeLens: config.get<boolean>('showCodeLens', true),
     autoRefresh: config.get<boolean>('autoRefresh', true),
     maxPreviewWidth: clamp(config.get<number>('maxPreviewWidth', 180), 80, 1200),
     viewBoxBorderColor: sanitizeCssColor(config.get<string>('viewBoxBorderColor', '#4da3ff')),
